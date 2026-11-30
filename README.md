@@ -1,7 +1,7 @@
 [README.md](https://github.com/user-attachments/files/35594167/README.md)
 
 # Mini AI Cybersecurity Assistant
-**ENSP355 – AI in Cyber Security · Capstone · K.R. Mangalam University** · Author: Mayank Raj (2401010100)
+**ENSP355 – AI in Cyber Security · Capstone · K.R. Mangalam University** · Author: Aditya maindola (2401010011)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/ai-cybersecurity-assistant/blob/main/AI_Cybersecurity_Assistant.ipynb)
 
