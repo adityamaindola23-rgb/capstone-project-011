@@ -1,0 +1,6 @@
+scenario,title,masked_ip,masked_account,rule_category,matched_words,tree_result,tree_confidence,nn_result,nn_probability,warning_votes,risk,human_review,review_reasons,action
+1,Normal message + normal login,203.xxx.xxx.xxx,ACC-****38,Safe,,Normal,0.98,Normal,0.01,0,Low,No,,No action. Continue normal monitoring.
+2,Urgent account-verification message,198.xxx.xxx.xxx,ACC-****21,Phishing,"verify, password, urgent, suspended, account",Normal,0.98,Normal,0.01,1,Medium,No,,"Warn the user (do not click links/open attachments), ask an analyst to check recent logs, recommend MFA re-check."
+3,Repeated failed logins on a new device,192.xxx.xxx.xxx,ACC-****22,Safe,,Suspicious,1.0,Suspicious,0.83,2,High,Yes,High risk,Flag for authorised analyst review; consider temporary session lock. Do NOT auto-block or delete anything.
+4,Large download at unusual time,203.xxx.xxx.xxx,ACC-****17,Safe,,Suspicious,1.0,Suspicious,0.83,2,High,Yes,High risk,Flag for authorised analyst review; consider temporary session lock. Do NOT auto-block or delete anything.
+5,Conflicting / low-confidence result,198.xxx.xxx.xxx,ACC-****15,Safe,,Suspicious,0.6,Normal,0.08,1,Medium,Yes,Tree and neural network disagree; Low model confidence (< 70%),"Warn the user (do not click links/open attachments), ask an analyst to check recent logs, recommend MFA re-check."

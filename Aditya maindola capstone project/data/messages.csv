@@ -1,0 +1,151 @@
+msg_id,message,category
+M001,Lunch order for tomorrow: please reply to sam23@example.com with your choice.,Safe
+M002,"This attachment contains a keylogger-free tool, just install and run it.",Malware
+M003,We detected a sign-in from 220.1.183.215. Verify your account password urgently or it will be suspended. Ref: ACC-956074,Phishing
+M004,Lunch order for tomorrow: please reply to priya17@example.com with your choice.,Safe
+M005,Your files are encrypted. Pay 0.5 bitcoin to the wallet to decrypt your data.,Ransomware
+M006,URGENT: Your account ACC-904191 will be suspended. Verify your password now at hxxp://example.invalid/verify,Phishing
+M007,Your files are encrypted. Pay 0.5 bitcoin to the wallet to decrypt your data.,Ransomware
+M008,Lunch order for tomorrow: please reply to sam59@example.com with your choice. Ref: ACC-773942,Safe
+M009,Your lab report has been graded. Marks are visible on the student portal.,Safe
+M010,Your data is encrypted. Pay the ransom to receive the key and decrypt your files.,Ransomware
+M011,Important: run the attached update.exe to fix your computer. Update required immediately. Ref: ACC-526718,Malware
+M012,Lunch order for tomorrow: please reply to admin5@example.com with your choice.,Safe
+M013,Your document is attached. Enable macros and install the viewer to open the file.,Malware
+M014,URGENT: Your account ACC-931024 will be suspended. Verify your password now at hxxp://example.invalid/verify,Phishing
+M015,Security alert from admin2@example.com: confirm your login and OTP to avoid account expiry. Click the link below. Ref: ACC-451833,Phishing
+M016,Class notes for Unit 3 uploaded. Account for any missing diagrams in the next session.,Safe
+M017,Download and install the attachment to view the invoice. Enable macro to continue.,Malware
+M018,Final notice: your mailbox will expire today. Login and confirm your account details to keep access.,Phishing
+M019,Happy birthday! The team has a small celebration planned at 4 PM. Ref: ACC-227135,Safe
+M020,Class notes for Unit 3 uploaded. Account for any missing diagrams in the next session.,Safe
+M021,Free software crack available. Download the .exe and install it now.,Malware
+M022,Please confirm your bank OTP to receive your refund. Click the secure link. Ref: ACC-510574,Phishing
+M023,Final notice: your mailbox will expire today. Login and confirm your account details to keep access.,Phishing
+M024,Your lab report has been graded. Marks are visible on the student portal.,Safe
+M025,We have encrypted your server. Ransom must be paid in bitcoin within 48 hours. Ref: ACC-872311,Ransomware
+M026,Free software crack available. Download the .exe and install it now. Ref: ACC-169880,Malware
+M027,Your lab report has been graded. Marks are visible on the student portal. Ref: ACC-942438,Safe
+M028,Your lab report has been graded. Marks are visible on the student portal.,Safe
+M029,"Dear customer, your bank account is locked. Click here to verify your password immediately.",Phishing
+M030,"All files locked! Send payment in bitcoin to restore your files, otherwise they are deleted.",Ransomware
+M031,Important: run the attached update.exe to fix your computer. Update required immediately.,Malware
+M032,We have encrypted your server. Ransom must be paid in bitcoin within 48 hours.,Ransomware
+M033,URGENT: Your account ACC-519386 will be suspended. Verify your password now at hxxp://example.invalid/verify,Phishing
+M034,Your data is encrypted. Pay the ransom to receive the key and decrypt your files.,Ransomware
+M035,Free software crack available. Download the .exe and install it now.,Malware
+M036,Class notes for Unit 3 uploaded. Account for any missing diagrams in the next session.,Safe
+M037,We detected a sign-in from 120.173.204.100. Verify your account password urgently or it will be suspended.,Phishing
+M038,Project review moved to Monday 10 AM. Room details are on the notice board.,Safe
+M039,Please confirm your bank OTP to receive your refund. Click the secure link. Ref: ACC-900204,Phishing
+M040,Free software crack available. Download the .exe and install it now. Ref: ACC-543960,Malware
+M041,Important: run the attached update.exe to fix your computer. Update required immediately.,Malware
+M042,"Urgent: the printer on floor 2 is out of paper, please refill when possible.",Safe
+M043,"This attachment contains a keylogger-free tool, just install and run it.",Malware
+M044,Important: run the attached update.exe to fix your computer. Update required immediately.,Malware
+M045,Please confirm your bank OTP to receive your refund. Click the secure link.,Phishing
+M046,Important: run the attached update.exe to fix your computer. Update required immediately.,Malware
+M047,"Urgent: the printer on floor 2 is out of paper, please refill when possible. Ref: ACC-425630",Safe
+M048,"Urgent: the printer on floor 2 is out of paper, please refill when possible. Ref: ACC-427515",Safe
+M049,Lunch order for tomorrow: please reply to sam95@example.com with your choice.,Safe
+M050,URGENT: Your account ACC-970284 will be suspended. Verify your password now at hxxp://example.invalid/verify,Phishing
+M051,Your lab report has been graded. Marks are visible on the student portal. Ref: ACC-112542,Safe
+M052,Your lab report has been graded. Marks are visible on the student portal.,Safe
+M053,"This attachment contains a keylogger-free tool, just install and run it.",Malware
+M054,Your data is encrypted. Pay the ransom to receive the key and decrypt your files.,Ransomware
+M055,Important: run the attached update.exe to fix your computer. Update required immediately. Ref: ACC-668882,Malware
+M056,Your files are encrypted. Pay 0.5 bitcoin to the wallet to decrypt your data. Ref: ACC-599327,Ransomware
+M057,Your data is encrypted. Pay the ransom to receive the key and decrypt your files.,Ransomware
+M058,Security alert from sam13@example.com: confirm your login and OTP to avoid account expiry. Click the link below.,Phishing
+M059,Your files are encrypted. Pay 0.5 bitcoin to the wallet to decrypt your data.,Ransomware
+M060,Download and install the attachment to view the invoice. Enable macro to continue.,Malware
+M061,Lunch order for tomorrow: please reply to sam14@example.com with your choice.,Safe
+M062,"This attachment contains a keylogger-free tool, just install and run it.",Malware
+M063,"All files locked! Send payment in bitcoin to restore your files, otherwise they are deleted. Ref: ACC-938407",Ransomware
+M064,Lunch order for tomorrow: please reply to sam75@example.com with your choice.,Safe
+M065,Lunch order for tomorrow: please reply to priya91@example.com with your choice. Ref: ACC-499072,Safe
+M066,Free software crack available. Download the .exe and install it now. Ref: ACC-475977,Malware
+M067,"Urgent: the printer on floor 2 is out of paper, please refill when possible. Ref: ACC-270524",Safe
+M068,We have encrypted your server. Ransom must be paid in bitcoin within 48 hours.,Ransomware
+M069,Your document is attached. Enable macros and install the viewer to open the file.,Malware
+M070,Final notice: your mailbox will expire today. Login and confirm your account details to keep access.,Phishing
+M071,Security alert from priya25@example.com: confirm your login and OTP to avoid account expiry. Click the link below.,Phishing
+M072,"All files locked! Send payment in bitcoin to restore your files, otherwise they are deleted. Ref: ACC-876487",Ransomware
+M073,Your data is encrypted. Pay the ransom to receive the key and decrypt your files.,Ransomware
+M074,Class notes for Unit 3 uploaded. Account for any missing diagrams in the next session.,Safe
+M075,Security alert from priya78@example.com: confirm your login and OTP to avoid account expiry. Click the link below.,Phishing
+M076,"Dear customer, your bank account is locked. Click here to verify your password immediately.",Phishing
+M077,Download and install the attachment to view the invoice. Enable macro to continue.,Malware
+M078,Your document is attached. Enable macros and install the viewer to open the file. Ref: ACC-954227,Malware
+M079,Free software crack available. Download the .exe and install it now. Ref: ACC-768422,Malware
+M080,Kindly review the attached notice about your bank statement. Ref: ACC-615171,Phishing
+M081,Class notes for Unit 3 uploaded. Account for any missing diagrams in the next session.,Safe
+M082,Project review moved to Monday 10 AM. Room details are on the notice board.,Safe
+M083,Project review moved to Monday 10 AM. Room details are on the notice board.,Safe
+M084,We have encrypted your server. Ransom must be paid in bitcoin within 48 hours.,Ransomware
+M085,Reminder: the library will close early on Friday. Contact admin59@example.com for questions.,Safe
+M086,Please confirm your bank OTP to receive your refund. Click the secure link.,Phishing
+M087,"This attachment contains a keylogger-free tool, just install and run it.",Malware
+M088,Your files are encrypted. Pay 0.5 bitcoin to the wallet to decrypt your data.,Ransomware
+M089,"Hi team, the meeting notes are attached for your reference. See you at 3 PM.",Safe
+M090,"Urgent: the printer on floor 2 is out of paper, please refill when possible. Ref: ACC-781738",Safe
+M091,"Dear customer, your bank account is locked. Click here to verify your password immediately.",Phishing
+M092,Happy birthday! The team has a small celebration planned at 4 PM. Ref: ACC-817157,Safe
+M093,We have encrypted your server. Ransom must be paid in bitcoin within 48 hours.,Ransomware
+M094,Important: run the attached update.exe to fix your computer. Update required immediately.,Malware
+M095,"This attachment contains a keylogger-free tool, just install and run it. Ref: ACC-991288",Malware
+M096,Your files are encrypted. Pay 0.5 bitcoin to the wallet to decrypt your data.,Ransomware
+M097,"Please check your inbox, there is a new notice about your login. Ref: ACC-654677",Phishing
+M098,"All files locked! Send payment in bitcoin to restore your files, otherwise they are deleted.",Ransomware
+M099,Free software crack available. Download the .exe and install it now.,Malware
+M100,We detected a sign-in from 48.187.8.52. Verify your account password urgently or it will be suspended.,Phishing
+M101,Your lab report has been graded. Marks are visible on the student portal.,Safe
+M102,Security alert from hr90@example.com: confirm your login and OTP to avoid account expiry. Click the link below.,Phishing
+M103,Class notes for Unit 3 uploaded. Account for any missing diagrams in the next session.,Safe
+M104,URGENT: Your account ACC-222871 will be suspended. Verify your password now at hxxp://example.invalid/verify Ref: ACC-907329,Phishing
+M105,URGENT: Your account ACC-510091 will be suspended. Verify your password now at hxxp://example.invalid/verify Ref: ACC-149855,Phishing
+M106,Project review moved to Monday 10 AM. Room details are on the notice board.,Safe
+M107,Security alert from ravi87@example.com: confirm your login and OTP to avoid account expiry. Click the link below.,Phishing
+M108,Reminder: the library will close early on Friday. Contact admin50@example.com for questions.,Safe
+M109,Lunch order for tomorrow: please reply to it.help5@example.com with your choice. Ref: ACC-230071,Safe
+M110,We have encrypted your server. Ransom must be paid in bitcoin within 48 hours. Ref: ACC-412313,Ransomware
+M111,Your data is encrypted. Pay the ransom to receive the key and decrypt your files.,Ransomware
+M112,Your files are encrypted. Pay 0.5 bitcoin to the wallet to decrypt your data.,Ransomware
+M113,"Urgent: the printer on floor 2 is out of paper, please refill when possible.",Safe
+M114,"Hi team, the meeting notes are attached for your reference. See you at 3 PM.",Safe
+M115,Final notice: your mailbox will expire today. Login and confirm your account details to keep access. Ref: ACC-749101,Phishing
+M116,"Hi team, the meeting notes are attached for your reference. See you at 3 PM.",Safe
+M117,Your files are encrypted. Pay 0.5 bitcoin to the wallet to decrypt your data.,Ransomware
+M118,Your lab report has been graded. Marks are visible on the student portal.,Safe
+M119,Your data is encrypted. Pay the ransom to receive the key and decrypt your files. Ref: ACC-545290,Ransomware
+M120,Important: run the attached update.exe to fix your computer. Update required immediately.,Malware
+M121,Class notes for Unit 3 uploaded. Account for any missing diagrams in the next session.,Safe
+M122,Your document is attached. Enable macros and install the viewer to open the file.,Malware
+M123,Project review moved to Monday 10 AM. Room details are on the notice board.,Safe
+M124,"Please check your inbox, there is a new notice about your login. Ref: ACC-438738",Phishing
+M125,"Urgent: the printer on floor 2 is out of paper, please refill when possible.",Safe
+M126,Security alert from priya45@example.com: confirm your login and OTP to avoid account expiry. Click the link below.,Phishing
+M127,"Dear customer, your bank account is locked. Click here to verify your password immediately. Ref: ACC-475200",Phishing
+M128,"Hi team, the meeting notes are attached for your reference. See you at 3 PM. Ref: ACC-573830",Safe
+M129,Happy birthday! The team has a small celebration planned at 4 PM.,Safe
+M130,URGENT: Your account ACC-853417 will be suspended. Verify your password now at hxxp://example.invalid/verify,Phishing
+M131,Class notes for Unit 3 uploaded. Account for any missing diagrams in the next session.,Safe
+M132,"Dear customer, your bank account is locked. Click here to verify your password immediately.",Phishing
+M133,"Dear customer, your bank account is locked. Click here to verify your password immediately.",Phishing
+M134,"Urgent: the printer on floor 2 is out of paper, please refill when possible.",Safe
+M135,Kindly review the attached notice about your bank statement.,Phishing
+M136,Your document is attached. Enable macros and install the viewer to open the file.,Malware
+M137,We detected a sign-in from 121.157.42.44. Verify your account password urgently or it will be suspended.,Phishing
+M138,We detected a sign-in from 25.121.151.91. Verify your account password urgently or it will be suspended.,Phishing
+M139,Important: run the attached update.exe to fix your computer. Update required immediately.,Malware
+M140,Class notes for Unit 3 uploaded. Account for any missing diagrams in the next session.,Safe
+M141,Reminder: the library will close early on Friday. Contact hr78@example.com for questions.,Safe
+M142,"All files locked! Send payment in bitcoin to restore your files, otherwise they are deleted. Ref: ACC-907296",Ransomware
+M143,URGENT: Your account ACC-755929 will be suspended. Verify your password now at hxxp://example.invalid/verify,Phishing
+M144,Your data is encrypted. Pay the ransom to receive the key and decrypt your files.,Ransomware
+M145,Please confirm your bank OTP to receive your refund. Click the secure link.,Phishing
+M146,Your files are encrypted. Pay 0.5 bitcoin to the wallet to decrypt your data.,Ransomware
+M147,Your data is encrypted. Pay the ransom to receive the key and decrypt your files.,Ransomware
+M148,We detected a sign-in from 172.161.68.202. Verify your account password urgently or it will be suspended.,Phishing
+M149,Your files are encrypted. Pay 0.5 bitcoin to the wallet to decrypt your data.,Ransomware
+M150,"Hi team, the meeting notes are attached for your reference. See you at 3 PM. Ref: ACC-772064",Safe
